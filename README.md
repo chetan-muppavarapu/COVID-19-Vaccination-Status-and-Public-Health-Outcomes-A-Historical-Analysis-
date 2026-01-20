@@ -1,0 +1,2 @@
+# COVID-19-Vaccination-Status-and-Public-Health-Outcomes-A-Historical-Analysis-
+Conducted a comprehensive data analysis using Python, R, MySQL, and AWS S3 to evaluate COVID-19 vaccination and booster effectiveness. The study identified significant reductions in hospitalization and mortality rates among vaccinated individuals, especially older adults, highlighting the importance of booster programs in public health planning.
